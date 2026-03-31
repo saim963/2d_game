@@ -1,0 +1,25 @@
+# Virtual Environment
+game_env/
+.venv/
+env/
+venv/
+ENV/
+
+# Python Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Antigravity/Gemini Specific
+.gemini/
